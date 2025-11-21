@@ -1,12 +1,32 @@
 import { AppCategory, AppData, JobData, StatData } from './types';
 import { Smartphone, Code2, Download, Trophy } from 'lucide-react';
 
+import profileImage from './assets/images/profile.png';
+import anniversaryTrackerIcon from './assets/images/anniversary-tracker-icon.png';
+import anniversaryTrackerScreenshot1 from './assets/images/anniversary-tracker-screenshot-1.png';
+import linkSaverIcon from './assets/images/link-saver-icon.png';
+import linkSaverScreenshot1 from './assets/images/link-saver-screenshot-1.png';
+import cardValueTrackerIcon from './assets/images/card-value-tracker-icon.png';
+import cardValueTrackerScreenshot1 from './assets/images/card-value-tracker-screenshot-1.png';
+import sunriseSunsetTrackerIcon from './assets/images/sunrise-sunset-tracker-icon.png';
+import sunriseSunsetTrackerScreenshot1 from './assets/images/sunrise-sunset-tracker-screenshot-1.png';
+import vidcompressionIcon from './assets/images/vidcompression-icon.png';
+import photoImageCompressionIcon from './assets/images/photo-image-compression-icon.png';
+import birthdayTrackerIcon from './assets/images/birthday-tracker-icon.png';
+import lullabyPalIcon from './assets/images/lullaby-pal-icon.png';
+import toDoListIcon from './assets/images/to-do-list-icon.png';
+import waterThemPlantsIcon from './assets/images/water-them-plants-icon.png';
+import pomodoroTimerIcon from './assets/images/pomodoro-timer-icon.png';
+import mortgageCalculatorIcon from './assets/images/mortgage-calculator-icon.png';
+import coupleDaysCounterIcon from './assets/images/couple-days-counter-icon.png';
+import drivingTheoryTestIcon from './assets/images/driving-theory-test-icon.png';
+
 export const HERO_CONTENT = {
   name: "Cong Le",
   title: "Principal iOS Developer",
   subtitle: "Principal iOS Developer at Capital One. 10+ years of experience crafting exceptional mobile experiences.",
   blurb: "I'm a relaxed and diligent individual with a mantra of gravitating towards the positive. From building enterprise-scale banking apps to personal utilities used by over 500k people, I love solving problems with code.",
-  profileImage: "https://github.com/CongL3.png",
+  profileImage: profileImage,
   email: "anniversarytrackerteamcong@gmail.com",
   appStoreLink: "https://apps.apple.com/gb/developer/cong-le/id954373766",
   githubLink: "https://github.com/CongL3",
@@ -82,9 +102,9 @@ export const APPS: AppData[] = [
     downloads: "450k+",
     rating: 4.7,
     iconColor: "bg-red-500",
-    iconUrl: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=200&h=200&q=80",
+    iconUrl: anniversaryTrackerIcon,
     isFeatured: true,
-    screenshots: ["https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=600&auto=format&fit=crop"]
+    screenshots: [anniversaryTrackerScreenshot1]
   },
   {
     id: "linksaver",
@@ -92,8 +112,8 @@ export const APPS: AppData[] = [
     category: AppCategory.UTILITIES,
     description: "Fast and easy bookmark management for your favorite URLs.",
     iconColor: "bg-emerald-500",
-    iconUrl: "https://images.unsplash.com/photo-1481487484168-9b930d55208d?auto=format&fit=crop&w=200&h=200&q=80",
-    screenshots: ["https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=600&auto=format&fit=crop"]
+    iconUrl: linkSaverIcon,
+    screenshots: [linkSaverScreenshot1]
   },
   {
     id: "cardvalue",
@@ -101,8 +121,8 @@ export const APPS: AppData[] = [
     category: AppCategory.ENTERTAINMENT,
     description: "Track the value of your Pokemon trading card collection.",
     iconColor: "bg-yellow-500",
-    iconUrl: "https://images.unsplash.com/photo-1613771404784-3a5686aa2be3?auto=format&fit=crop&w=200&h=200&q=80",
-    screenshots: ["https://images.unsplash.com/photo-1601985705806-0b6673209299?q=80&w=600&auto=format&fit=crop"]
+    iconUrl: cardValueTrackerIcon,
+    screenshots: [cardValueTrackerScreenshot1]
   },
   {
     id: "sunrise",
@@ -110,8 +130,8 @@ export const APPS: AppData[] = [
     category: AppCategory.WEATHER,
     description: "Accurate solar tracking for photographers and outdoor enthusiasts.",
     iconColor: "bg-amber-500",
-    iconUrl: "https://images.unsplash.com/photo-1495539406979-bf61750d38ad?auto=format&fit=crop&w=200&h=200&q=80",
-    screenshots: ["https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=600&auto=format&fit=crop"]
+    iconUrl: sunriseSunsetTrackerIcon,
+    screenshots: [sunriseSunsetTrackerScreenshot1]
   },
   {
     id: "vidcomp",
@@ -119,7 +139,7 @@ export const APPS: AppData[] = [
     category: AppCategory.PHOTO_VIDEO,
     description: "Efficient video compression tool to save space on your device.",
     iconColor: "bg-blue-500",
-    iconUrl: "https://images.unsplash.com/photo-1535016120720-40c6874c3b1c?auto=format&fit=crop&w=200&h=200&q=80"
+    iconUrl: vidcompressionIcon
   },
   {
     id: "photocomp",
@@ -127,7 +147,7 @@ export const APPS: AppData[] = [
     category: AppCategory.PHOTO_VIDEO,
     description: "Optimize your photo library by compressing images without losing quality.",
     iconColor: "bg-purple-500",
-    iconUrl: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=200&h=200&q=80"
+    iconUrl: photoImageCompressionIcon
   },
   {
     id: "birthday",
@@ -135,7 +155,7 @@ export const APPS: AppData[] = [
     category: AppCategory.PRODUCTIVITY,
     description: "Never forget a birthday again with automated reminders.",
     iconColor: "bg-pink-500",
-    iconUrl: "https://images.unsplash.com/photo-1557844191-40736d139d25?auto=format&fit=crop&w=200&h=200&q=80"
+    iconUrl: birthdayTrackerIcon
   },
   {
     id: "lullaby",
@@ -143,7 +163,7 @@ export const APPS: AppData[] = [
     category: AppCategory.LIFESTYLE,
     description: "Soothing sounds to help babies and adults sleep better.",
     iconColor: "bg-indigo-400",
-    iconUrl: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=200&h=200&q=80"
+    iconUrl: lullabyPalIcon
   },
   {
     id: "todo",
@@ -151,7 +171,7 @@ export const APPS: AppData[] = [
     category: AppCategory.PRODUCTIVITY,
     description: "Minimalist task management focusing on one thing at a time.",
     iconColor: "bg-orange-500",
-    iconUrl: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=200&h=200&q=80"
+    iconUrl: toDoListIcon
   },
   {
     id: "waterplants",
@@ -159,7 +179,7 @@ export const APPS: AppData[] = [
     category: AppCategory.LIFESTYLE,
     description: "Plant care reminders to keep your green friends alive. (1k+ downloads)",
     iconColor: "bg-green-600",
-    iconUrl: "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?auto=format&fit=crop&w=200&h=200&q=80"
+    iconUrl: waterThemPlantsIcon
   },
   {
     id: "pomodoro",
@@ -167,7 +187,7 @@ export const APPS: AppData[] = [
     category: AppCategory.PRODUCTIVITY,
     description: "Time management technique implementation for better productivity.",
     iconColor: "bg-red-400",
-    iconUrl: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=200&h=200&q=80"
+    iconUrl: pomodoroTimerIcon
   },
   {
     id: "mortgage",
@@ -175,7 +195,7 @@ export const APPS: AppData[] = [
     category: AppCategory.FINANCE,
     description: "Simple financial tool to calculate mortgage repayments.",
     iconColor: "bg-cyan-600",
-    iconUrl: "https://images.unsplash.com/photo-1565514020176-dbf2277f230e?auto=format&fit=crop&w=200&h=200&q=80"
+    iconUrl: mortgageCalculatorIcon
   },
   {
     id: "coupledays",
@@ -183,7 +203,7 @@ export const APPS: AppData[] = [
     category: AppCategory.LIFESTYLE,
     description: "Track relationship milestones and days together.",
     iconColor: "bg-rose-500",
-    iconUrl: "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=200&h=200&q=80"
+    iconUrl: coupleDaysCounterIcon
   },
   {
     id: "driving",
@@ -191,6 +211,6 @@ export const APPS: AppData[] = [
     category: AppCategory.EDUCATION,
     description: "Complete preparation guide for the UK driving theory test.",
     iconColor: "bg-slate-700",
-    iconUrl: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=200&h=200&q=80"
+    iconUrl: drivingTheoryTestIcon
   }
 ];
